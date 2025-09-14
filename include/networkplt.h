@@ -2,6 +2,7 @@
 #define NETWORKPLT_H
 
 #include <QMainWindow>
+#include <QVector>
 
 QT_BEGIN_NAMESPACE
 namespace Ui {

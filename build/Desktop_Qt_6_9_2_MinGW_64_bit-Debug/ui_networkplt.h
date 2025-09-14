@@ -16,6 +16,7 @@
 #include <QtWidgets/QMenuBar>
 #include <QtWidgets/QStatusBar>
 #include <QtWidgets/QWidget>
+#include <qcustomplot.h>
 
 QT_BEGIN_NAMESPACE
 
@@ -24,6 +25,7 @@ class Ui_NetworkPlt
 public:
     QWidget *centralwidget;
     QLabel *label;
+    QCustomPlot *customplot;
     QMenuBar *menubar;
     QStatusBar *statusbar;
 
@@ -40,6 +42,9 @@ public:
         QFont font;
         font.setPointSize(20);
         label->setFont(font);
+        customplot = new QCustomPlot(centralwidget);
+        customplot->setObjectName("customplot");
+        customplot->setGeometry(QRect(50, 110, 1201, 451));
         NetworkPlt->setCentralWidget(centralwidget);
         menubar = new QMenuBar(NetworkPlt);
         menubar->setObjectName("menubar");
