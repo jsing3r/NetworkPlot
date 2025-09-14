@@ -307,6 +307,7 @@ Makefile: ../../NetworkPlot.pro ../../../../6.9.2/mingw_64/mkspecs/features/spec
 		../../../../6.9.2/mingw_64/mkspecs/features/yacc.prf \
 		../../../../6.9.2/mingw_64/mkspecs/features/lex.prf \
 		../../NetworkPlot.pro \
+		../../../../6.9.2/mingw_64/lib/Qt6PrintSupport.prl \
 		../../../../6.9.2/mingw_64/lib/Qt6Widgets.prl \
 		../../../../6.9.2/mingw_64/lib/Qt6Gui.prl \
 		../../../../6.9.2/mingw_64/lib/Qt6Core.prl \
@@ -550,6 +551,7 @@ Makefile: ../../NetworkPlot.pro ../../../../6.9.2/mingw_64/mkspecs/features/spec
 ../../../../6.9.2/mingw_64/mkspecs/features/yacc.prf:
 ../../../../6.9.2/mingw_64/mkspecs/features/lex.prf:
 ../../NetworkPlot.pro:
+../../../../6.9.2/mingw_64/lib/Qt6PrintSupport.prl:
 ../../../../6.9.2/mingw_64/lib/Qt6Widgets.prl:
 ../../../../6.9.2/mingw_64/lib/Qt6Gui.prl:
 ../../../../6.9.2/mingw_64/lib/Qt6Core.prl:

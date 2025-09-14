@@ -1,6 +1,6 @@
 QT       += core gui
 
-greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
+greaterThan(QT_MAJOR_VERSION, 4): QT += core gui widgets printsupport
 
 CONFIG += c++17
 
@@ -13,10 +13,12 @@ VPATH += src/
 
 SOURCES += \
     main.cpp \
-    src/networkplt.cpp
+    src/networkplt.cpp \
+    src/qcustomplot.cpp
 
 HEADERS += \
-    include/networkplt.h
+    include/networkplt.h \
+    include/qcustomplot.h
 
 FORMS += \
     networkplt.ui
